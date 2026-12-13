@@ -1,4 +1,4 @@
-local DeadField = loadstring(game:HttpGet("https://raw.githubusercontent.com/YOU/DeadField/main/DeadField.lua"))()
+local DeadField = loadstring(game:HttpGet("https://raw.githubusercontent.com/jabahsigma-collab/DeadField/refs/heads/main/DeadField.lua"))()
 
 local Lighting = game:GetService("Lighting")
 
